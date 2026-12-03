@@ -32,6 +32,7 @@ fplll is distributed under the [GNU Lesser General Public License](COPYING) (eit
   * [Compilation](#compilation)
     * [Installation from packages](#Installation-from-packages)
     	* [Ubuntu and Debian](#Ubuntu-and-Debian)
+    	* [openSUSE](#openSUSE)
     	* [Conda](#Conda)
     	* [MacOS](#MacOS)
     	* [Docker and AWS](#Docker-and-AWS)
@@ -74,6 +75,12 @@ sudo aptitude install fplll-tools
 
 If you want to use Synaptic, then you will need to search for the `fplll-tools` package using the search bar.
 
+### openSUSE ###
+fplll is packaged for openSUSE. To install it, run the following command
+
+``` 
+sudo zypper install fplll
+```
 
 ### Conda ###
 fplll can be installed natively as a conda package using the following command
